@@ -40,4 +40,6 @@ dependencies {
 
 tasks.named('test') {
 	useJUnitPlatform()
+	// 실행 셸의 운영 프로필을 상속하지 않고 테스트 전용 H2 설정을 사용합니다.
+	systemProperty 'spring.profiles.active', 'test'
 }

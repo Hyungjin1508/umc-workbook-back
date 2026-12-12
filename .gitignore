@@ -36,11 +36,13 @@ out/
 ### VS Code ###
 .vscode/
 
-### Local database credentials ###
-/src/main/resources/application.yaml
+### Shared application YAML contains environment placeholders, not secrets ###
 
 ### Local environment files and IDE run configurations ###
 .env
 .env.*
 *.env
 .run/
+
+### AWS private keys ###
+*.pem
