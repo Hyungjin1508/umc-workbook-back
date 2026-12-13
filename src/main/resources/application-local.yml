@@ -1,0 +1,6 @@
+spring:
+  datasource:
+    url: jdbc:mysql://127.0.0.1:3306/umc_study
+    # DB_USER가 없으면 기존 로컬 개발 계정을 그대로 사용합니다.
+    username: ${DB_USER:root}
+    password: ${DB_PASSWORD}
